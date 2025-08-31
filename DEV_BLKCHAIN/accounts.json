@@ -1,0 +1,18 @@
+{
+    "client1": {
+        "address": "0xA5454B8647A7526C36b7807C46BD185Dfd964530",
+        "private_key": "c4316e0a099f358b6cbceacfeab2664de0515cd0e1b569a75140bc30a07aebd5"
+    },
+    "client2": {
+        "address": "0xE7BD409844817CDeCe31Cc9548022b13CbEC5EAf",
+        "private_key": "81a7bf6e2d5e5afaf6a17b6d40e0194f148be8b66c11185a2fb38e0298553790"
+    },
+    "client3": {
+        "address": "0x27d62fAb898Ce9CBf591476dCE5ccf70f2dd6bc7",
+        "private_key": "822039000c39941ca1b143d801da3b0b5f88abf1e915639c6351eb9ecf4513c7"
+    },
+    "client4": {
+        "address": "0xdDeFA2a158dEe3178d3f3046487bD2e9bA291d72",
+        "private_key": "0107ab3945e284bf1567b1e5b40e56794e6ca2ee9a8c18adfa7c68699c9c0d2c"
+    }
+}
